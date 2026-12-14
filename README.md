@@ -1,0 +1,98 @@
+<div align="center">
+
+<img src="docs/assets/hero_banner.jpg" alt="Notebook Style Compiler: Understand Anything in Any Style" width="100%" />
+
+# Notebook Style Compiler
+
+**Understand anything in Gemini Notebook (formerly NotebookLM). In any style.**
+
+`39 visual styles` · `10 craft families` · `6 native Studio outputs` · `1,872 tested creations` · `Free & Open`
+
+[**Interactive Gallery (`bevelez.ai`)**](https://bevelez.ai/gemini-notebook-secret-menu/) &nbsp;·&nbsp; [**1,872 Live Examples Vault**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) &nbsp;·&nbsp; [**How-To & FAQ**](HOW_TO_AND_FAQ.md) &nbsp;·&nbsp; [**Tips & Tricks**](TIPS_AND_TRICKS.md) &nbsp;·&nbsp; [**Style Builder (`#40`)**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720)
+
+</div>
+
+---
+
+<table>
+  <tr>
+    <td width="33.3%" align="center">
+      <a href="styles/30_isometric_3d_diorama.md"><img src="docs/assets/readme_showcase/01_3d_isometric.jpg" alt="3D Isometric Cutaway" width="100%" /></a><br/>
+      <sub><strong>#30 3D Isometric Cutaway</strong> · <a href="styles/30_isometric_3d_diorama.md"><code>.md</code></a></sub>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="styles/32_sunlit_3d_cel_hd.md"><img src="docs/assets/readme_showcase/02_sunlit_3d.jpg" alt="Sunlit 3D Cel-Shaded HD" width="100%" /></a><br/>
+      <sub><strong>#32 Sunlit 3D Cel-Shaded</strong> · <a href="styles/32_sunlit_3d_cel_hd.md"><code>.md</code></a></sub>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="styles/17_stop_motion_polymer_clay.md"><img src="docs/assets/readme_showcase/03_claymation_3d.jpg" alt="Stop-Motion Polymer Clay 3D" width="100%" /></a><br/>
+      <sub><strong>#17 Stop-Motion Clay 3D</strong> · <a href="styles/17_stop_motion_polymer_clay.md"><code>.md</code></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" align="center">
+      <a href="styles/07_stained_glass_mosaic.md"><img src="docs/assets/readme_showcase/04_stained_glass.jpg" alt="Cathedral Stained Glass" width="100%" /></a><br/>
+      <sub><strong>#07 Cathedral Stained Glass</strong> · <a href="styles/07_stained_glass_mosaic.md"><code>.md</code></a></sub>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="styles/01_ukiyoe_edo_woodblock.md"><img src="docs/assets/readme_showcase/08_ukiyoe.jpg" alt="Ukiyo-e Edo Woodblock" width="100%" /></a><br/>
+      <sub><strong>#01 Ukiyo-e Edo Woodblock</strong> · <a href="styles/01_ukiyoe_edo_woodblock.md"><code>.md</code></a></sub>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="styles/26_pixel_16bit_rpg.md"><img src="docs/assets/readme_showcase/06_16bit_rpg.jpg" alt="16-Bit Pixel RPG Overworld" width="100%" /></a><br/>
+      <sub><strong>#26 16-Bit Pixel RPG</strong> · <a href="styles/26_pixel_16bit_rpg.md"><code>.md</code></a></sub>
+    </td>
+  </tr>
+</table>
+
+Each style in [`styles/`](styles/) is **one standalone `.md` file** that transforms all **6 native Gemini Notebook Studio outputs** from the exact same upload:
+
+`Standard Infographic` · `Detailed Infographic (BETA)` · `Presenter Slides` · `Detailed Deck` · `9:16 Video Short` · `16:9 Cinematic Video`
+
+---
+
+## Click Through 1,872 Live Examples Inside Gemini Notebook
+
+Every style below was tested across **8 different topics** and **all 6 Studio modes** (`39 x 8 x 6 = 1,872` real creations). Explore the interactive showcase on [**bevelez.ai**](https://bevelez.ai/gemini-notebook-secret-menu/) or open the [**42-Slide Interactive Vault (Google Slides)**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) to tap any style and topic and launch it directly inside your own Gemini Notebook app.
+
+---
+
+## Use Any Style in 3 Steps
+
+1. **Upload your notes + one style file:** In Gemini Notebook, click **`+ Sources -> Upload files`** and add your PDF, doc, article, or link alongside any **one** `.md` file from [`styles/`](styles/).
+2. **Check only two boxes (`2 sources selected`):** Select your notes and your one style file.
+3. **Generate in Studio:** Pick **Infographic** (`Landscape`), **Slide Deck** (`Default`), or **Video Overview** (`Short` or `Cinematic`), paste the short prompt at the bottom of the style file, and click **`Generate now`**.
+   - *For Shorts & Cinematic Videos:* Toggle **`Review producer notes`** ON before generating. When the blue **`Review`** button appears, paste the short follow-up note from the style file and click **`Proceed`**.
+
+Read the full walkthrough in [`HOW_TO_AND_FAQ.md`](HOW_TO_AND_FAQ.md) and quick creative tips (including native **Comic** tips) in [`TIPS_AND_TRICKS.md`](TIPS_AND_TRICKS.md).
+
+---
+
+## All 39 Visual Styles + Style Builder (`#40`)
+
+Organized in exact order across the **10 craft families** (`01` through `10`) matching [bevelez.ai](https://bevelez.ai/gemini-notebook-secret-menu/) and the 42-Slide Vault. Click any file to download or copy its ready-made prompts.
+
+| Preview | Craft Family & Style Files (All 6 Studio Modes) |
+| :---: | :--- |
+| <img src="docs/assets/renders_39/S01_T02_deck.jpg" width="260" alt="Print & Woodblock" /> | **01 · Print & Woodblock** *(`PRINT`)*<br/>- **#01** [Ukiyo-e Edo Woodblock](styles/01_ukiyoe_edo_woodblock.md)<br/>- **#11** [Renaissance Invention Codex](styles/11_renaissance_invention_codex.md)<br/>- **#18** [2-Tone Soy-Ink Risograph](styles/18_risograph_zine_2tone.md)<br/>- **#19** [1938 WPA Silkscreen Poster](styles/19_wpa_national_park_silkscreen.md) |
+| <img src="docs/assets/renders_39/S13_T01_deck.jpg" width="260" alt="Paper & Grid" /> | **02 · Paper & Grid** *(`EDITORIAL`)*<br/>- **#03** [1960s Cut-Paper Modernism](styles/03_1960s_cut_paper_modernism.md)<br/>- **#13** [Art Nouveau Gilded Lithograph](styles/13_art_nouveau_gilded_lithograph.md)<br/>- **#16** [Franco-Belgian Ligne Claire](styles/16_franco_belgian_ligne_claire.md)<br/>- **#22** [1958 Swiss Brutalist Poster](styles/22_swiss_brutalist_poster.md) |
+| <img src="docs/assets/renders_39/S06_T02_deck.jpg" width="260" alt="Technical & Cutaway" /> | **03 · Technical & Cutaway** *(`BLUEPRINT`)*<br/>- **#02** [Scale-Model Assembly Manual](styles/02_scale_model_assembly_manual.md)<br/>- **#06** [Prussian Blue Cyanotype](styles/06_cyanotype_blueprint.md)<br/>- **#25** [Scandinavian Flat-Pack Manual](styles/25_flatpack_assembly_manual.md)<br/>- **#31** [2D Isometric Architectural Cutaway](styles/31_isometric_2d_cutaway.md) |
+| <img src="docs/assets/renders_39/S07_T03_deck.jpg" width="260" alt="Obsidian & Gold" /> | **04 · Obsidian & Gold** *(`NOIR`)*<br/>- **#07** [Cathedral Stained Glass](styles/07_stained_glass_mosaic.md)<br/>- **#08** [Art Deco Obsidian & Gold](styles/08_art_deco_obsidian_gold.md)<br/>- **#12** [High-Contrast Chiaroscuro Noir](styles/12_film_noir_graphic_novel.md)<br/>- **#14** [Kintsugi Gold-Mended Ceramic](styles/14_kintsugi_gold_ceramic.md) |
+| <img src="docs/assets/renders_39/S09_T01_deck.jpg" width="260" alt="Neon & Vector" /> | **05 · Neon & Vector** *(`ELECTRIC`)*<br/>- **#05** [Nocturnal CMYK Halftone Comic](styles/05_halftone_cmyk_comic.md)<br/>- **#09** [1980s Retro Space Screenprint](styles/09_1980s_aerospace_screenprint.md)<br/>- **#20** [1982 CRT Vector Oscilloscope](styles/20_crt_vector_oscilloscope.md)<br/>- **#36** [Dark-Paper Deco Noir Cel](styles/36_dark_paper_deco_noir_cel.md) |
+| <img src="docs/assets/renders_39/S15_T01_deck.jpg" width="260" alt="Painted Worlds" /> | **06 · Painted Worlds** *(`STORYBOOK`)*<br/>- **#10** [1988 Hand-Painted Cel Anime](styles/10_cel_shaded_1988_anime.md)<br/>- **#15** [1990s Theatrical Gouache](styles/15_1990s_theatrical_gouache.md)<br/>- **#21** [Sunny Backyard Storybook](styles/21_sunny_backyard_storybook.md)<br/>- **#38** [Sunlit Pastel Colored-Pencil Storybook](styles/38_sunlit_pastel_colored_pencil.md) |
+| <img src="docs/assets/renders_39/S17_T08_deck.jpg" width="260" alt="Miniature & Craft" /> | **07 · Miniature & Craft** *(`TACTILE`)*<br/>- **#04** [Illuminated Papercut Diorama](styles/04_papercut_shadowbox.md)<br/>- **#17** [Stop-Motion Polymer Clay](styles/17_stop_motion_polymer_clay.md)<br/>- **#27** [Symmetrical Pastel Diorama Cinema](styles/27_symmetrical_pastel_cinema.md)<br/>- **#29** [Tilt-Shift Miniature World](styles/29_tilt_shift_miniature.md) |
+| <img src="docs/assets/renders_39/S26_T01_deck.jpg" width="260" alt="Retro & Arcade" /> | **08 · Retro & Arcade** *(`ARCADE`)*<br/>- **#23** [1930s Rubber-Hose Cartoon](styles/23_rubber_hose_1930s_cartoon.md)<br/>- **#24** [1950s Atomic Mid-Century Credits](styles/24_atomic_1950s_credits.md)<br/>- **#26** [16-Bit Pixel RPG Overworld](styles/26_pixel_16bit_rpg.md)<br/>- **#28** [Snap-Stud Toy Brick Diorama](styles/28_toy_brick_diorama.md) |
+| <img src="docs/assets/renders_39/S30_T06_deck.jpg" width="260" alt="3D & Futurism" /> | **09 · 3D & Futurism** *(`DIMENSION`)*<br/>- **#30** [3D Isometric Cutaway Diorama](styles/30_isometric_3d_diorama.md)<br/>- **#32** [Sunlit 3D Cel-Shaded HD](styles/32_sunlit_3d_cel_hd.md)<br/>- **#33** [1997 Low-Poly 32-Bit Console 3D](styles/33_lowpoly_1997_32bit.md)<br/>- **#34** [1970s Architectural Opaque Gouache](styles/34_retro_futurist_gouache_chrome.md) |
+| <img src="docs/assets/renders_39/S35_T01_deck.jpg" width="260" alt="Ink, Wash & Your Own" /> | **10 · Ink, Wash & Your Own** *(`OPEN SYSTEM`)*<br/>- **#35** [Ethereal Ink-Wash & Gold Filigree](styles/35_ethereal_inkwash_gold_filigree.md)<br/>- **#37** [Sumi-e Dry-Brush Concept Ink](styles/37_sumie_drybrush_concept_ink.md)<br/>- **#39** [Blue-Hour Twilight Watercolor Storybook](styles/39_blue_hour_twilight_watercolor.md)<br/>- **#40** [**Make Your Own Custom Style (`style_forge_notebook/`)**](style_forge_notebook/) |
+
+---
+
+## Make Your Own Style in One Message (`Slot #40`)
+
+Want a look that is not in the 39 styles above? Open the [**Public Style Builder Notebook**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720) directly, or build your own copy by uploading the **5 starter files** in [`style_forge_notebook/`](style_forge_notebook/) (`01` through `05`) into a fresh Gemini Notebook and pasting [`00_compiler_custom_instructions.md`](style_forge_notebook/00_compiler_custom_instructions.md) into **Chat -> Configure Chat -> Custom**. Describe any art style, palette, or reference image in plain English and get a ready-to-use `.md` style file plus copy-paste prompts for all 6 Studio outputs in a single reply.
+
+---
+
+## Credits
+
+Created by **Brandon Velez** ([@bevelez](https://x.com/bevelez) · [bevelez.ai](https://bevelez.ai)), GTM & Growth TPM on Gemini Notebook. Built with **Gemini 4 Neon inside Antigravity**. Hat tip to `@serenakeyitan` and `@YamilAyma` for early visual-prompt inspiration. *Project by @bevelez; views and creations are my own.*

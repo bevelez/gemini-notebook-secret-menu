@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notebook Style Compiler | Understand Anything. In Any Style.</title>
+  <meta name="description" content="Turn your notes, PDFs, or links in Gemini Notebook (formerly NotebookLM) into slides, infographics, Shorts, and videos in 39 visual styles, or invent your own in chat." />
+  <meta property="og:title" content="Understand anything. In any style." />
+  <meta property="og:description" content="39 ready-to-use style files in 10 visual families for Gemini Notebook, plus a simple Style Builder that turns any look you describe into a reusable style." />
+  <meta property="og:image" content="./assets/og_card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0c0c0f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+
+  <!-- Signature 10-Family Matte Spectrum Ribbon -->
+  <div class="spectrum-ribbon" aria-hidden="true">
+    <span style="background:#F2F0EB"></span>
+    <span style="background:#DDD7CE"></span>
+    <span style="background:#6B7078"></span>
+    <span style="background:#18181B"></span>
+    <span style="background:#2B4CE0"></span>
+    <span style="background:#4D8EC8"></span>
+    <span style="background:#DC6043"></span>
+    <span style="background:#D99622"></span>
+    <span style="background:#C42A33"></span>
+    <span style="background:#4F7B63"></span>
+  </div>
+
+  <!-- Sticky Architectural Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="rail-frame header-inner">
+      <a class="brand-wordmark" href="#top" id="brandHome" aria-label="Notebook Style Compiler home">
+        <span class="brand-light">Style</span><span class="brand-bold">Compiler</span>
+      </a>
+
+      <nav class="center-pill-nav" aria-label="Primary navigation">
+        <a class="pill-link active" href="#folio" data-nav="folio">10 Style Families</a>
+        <a class="pill-link" href="#architecture" data-nav="architecture">How It Works</a>
+        <a class="pill-link" href="#quickstart" data-nav="quickstart">30-Sec Setup</a>
+        <a class="pill-link" href="#worlds" data-nav="worlds">All 39 Styles</a>
+        <a class="pill-link" href="#proof" data-nav="proof">Real Examples</a>
+        <a class="pill-link" href="#compiler" data-nav="compiler">Make Your Own</a>
+        <a class="pill-link" href="#faq" data-nav="faq">How-To &amp; FAQ</a>
+      </nav>
+
+      <div class="header-utils">
+        <!-- Top-Right GitHub Widget (Minimal Rounded-Full Ghost Pill) -->
+        <a
+          class="gh-pill"
+          id="githubHeaderPill"
+          href="https://github.com/bevelez/gemini-notebook-secret-menu"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub repository bevelez/gemini-notebook-secret-menu"
+        >
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="gh-icon">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+          </svg>
+          <span class="gh-metric" id="githubStarCount">39 .md</span>
+        </a>
+
+        <button class="util-icon-btn" id="themeToggle" type="button" aria-label="Toggle Obsidian and Paper theme" title="Switch Obsidian / Paper theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button class="util-icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <a class="drawer-link" href="#folio">10 Style Families</a>
+        <a class="drawer-link" href="#architecture">How It Works</a>
+        <a class="drawer-link" href="#quickstart">30-Second Setup</a>
+        <a class="drawer-link" href="#worlds">All 39 Styles</a>
+        <a class="drawer-link" href="#proof">Real Examples</a>
+        <a class="drawer-link" href="#compiler">Make Your Own Style</a>
+        <a class="drawer-link" href="#faq">How-To &amp; FAQ</a>
+        <div class="drawer-foot">
+          <a class="drawer-ext" href="https://github.com/bevelez/gemini-notebook-secret-menu" target="_blank" rel="noopener noreferrer">GitHub Repository &nearr;</a>
+          <a class="drawer-ext" href="https://x.com/bevelez" target="_blank" rel="noopener noreferrer">@bevelez on X &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-frame">
+
+    <!-- ================================================================
+         ACT 1: HERO + INTERACTIVE 10-CARD HORIZONTAL ACCORDION FOLIO
+         ================================================================ -->
+    <section class="rail-frame rail-section folio-hero-section" id="folio" aria-labelledby="heroHeading">
+      <div class="folio-ambient-glow" id="folioAmbientGlow" aria-hidden="true"></div>
+
+      <div class="hero-header-compact">
+        <div class="hero-kicker">
+          <svg width="20" height="14.4" viewBox="0 0 183 132" fill="none" aria-hidden="true" style="flex-shrink:0"><g clip-path="url(#hkc)"><path d="M11.1654 96.9899C11.1654 94.5343 11.1652 95.7862 11.1411 93.7867M99.9227 96.5053L99.9305 96.9899M11.174 96.9895L11.1406 92.5899M135.854 92.5899L135.847 96.9895M11.1833 96.9908L11.1406 91.3642C11.1406 46.9808 47.1214 11 91.5048 11C135.888 11 171.869 46.9808 171.869 91.3642V96.9908" stroke="#3186FF" stroke-width="20.7701" stroke-miterlimit="10"/><path d="M11.1654 96.9903C11.1654 94.5348 11.1652 95.7867 11.1411 93.7872M11.174 96.99L11.1406 92.5904C11.1406 57.8861 39.807 30.7158 73.979 30.7158C108.151 30.7158 135.854 58.4184 135.854 92.5904L135.847 96.99M11.1833 96.9913L11.1406 91.3647" stroke="#4FA0FF" stroke-width="20.7701" stroke-miterlimit="10"/><path d="M146.232 125.379C146.232 128.688 143.55 131.37 140.241 131.37L131.454 131.37C128.145 131.37 125.462 128.688 125.462 125.379L125.462 96.9883L146.232 96.9883L146.232 125.379Z" fill="#4FA0FF"/><path d="M182.229 125.379C182.229 128.688 179.546 131.37 176.237 131.37L167.45 131.37C164.141 131.37 161.458 128.688 161.458 125.379L161.458 96.9883L182.229 96.9883L182.229 125.379Z" fill="#3186FF"/><path d="M54.1701 40.3701C84.8 40.3702 109.699 64.9027 110.293 95.3906H110.313V125.379C110.313 128.688 107.63 131.37 104.321 131.37H95.5334C92.2247 131.37 89.5423 128.688 89.5421 125.379V97.0371L89.5363 96.6738L89.5353 96.5889V96.5049C89.5352 76.9737 73.7013 61.1398 54.1701 61.1396C44.0225 61.1397 35.9048 64.6707 30.3898 70.1582C25.1342 75.3879 21.7163 82.9167 21.5304 92.3428L21.5656 96.9121H21.547C21.547 96.9371 21.548 96.9625 21.548 96.9883H21.5783V125.379C21.5781 128.688 18.8957 131.37 15.5871 131.37H6.79898C3.49033 131.37 0.807938 128.688 0.807768 125.379V97.0684L0.796049 97.0693V97.0674L0.78726 97.0684L0.786284 96.9893H0.778471C0.778471 96.181 0.776136 95.8018 0.775541 95.5918L0.772612 95.1797C0.771708 95.1296 0.770426 95.062 0.768705 94.96C0.764977 94.7389 0.760255 94.4256 0.754057 93.9121C0.746976 93.3254 0.749517 92.7408 0.75894 92.1592L0.75308 91.4424L0.775541 91.4414C1.17257 77.2293 6.49593 64.6332 15.7404 55.4346C25.5006 45.7229 39.0511 40.3701 54.1701 40.3701Z" fill="#76BBFF"/><path d="M54.1701 40.3701C84.8 40.3702 109.699 64.9027 110.293 95.3906H110.313V125.379C110.313 128.688 107.63 131.37 104.321 131.37H95.5334C92.2247 131.37 89.5423 128.688 89.5421 125.379V97.0371L89.5363 96.6738L89.5353 96.5889V96.5049C89.5352 76.9737 73.7013 61.1398 54.1701 61.1396C44.0225 61.1397 35.9048 64.6707 30.3898 70.1582C25.1342 75.3879 21.7163 82.9167 21.5304 92.3428L21.5656 96.9121H21.547C21.547 96.9371 21.548 96.9625 21.548 96.9883H21.5783V125.379C21.5781 128.688 18.8957 131.37 15.5871 131.37H6.79898C3.49033 131.37 0.807938 128.688 0.807768 125.379V97.0684L0.796049 97.0693V97.0674L0.78726 97.0684L0.786284 96.9893H0.778471C0.778471 96.181 0.776136 95.8018 0.775541 95.5918L0.772612 95.1797C0.771708 95.1296 0.770426 95.062 0.768705 94.96C0.764977 94.7389 0.760255 94.4256 0.754057 93.9121C0.746976 93.3254 0.749517 92.7408 0.75894 92.1592L0.75308 91.4424L0.775541 91.4414C1.17257 77.2293 6.49593 64.6332 15.7404 55.4346C25.5006 45.7229 39.0511 40.3701 54.1701 40.3701Z" fill="url(#hkr)"/></g><defs><radialGradient id="hkr" cx="0" cy="0" r="1" gradientTransform="matrix(-66.3048 3.99424 -5.65071 -93.8 91.7156 105.008)" gradientUnits="userSpaceOnUse"><stop offset="0.566674" stop-color="#76BBFF"/><stop offset="1" stop-color="#A9A8FF"/></radialGradient><clipPath id="hkc"><rect width="183" height="132" fill="white"/></clipPath></defs></svg>
+          <span>PROJECT BY @BEVELEZ &middot; 39 VISUAL STYLES &middot; 1 FILE &rarr; 6 FORMATS</span>
+        </div>
+
+        <h1 class="hero-h1" id="heroHeading">
+          Understand anything.<br /><span class="hero-h1-accent">In any style.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Drop one standalone style file next to your notes in Gemini Notebook.<br />
+          Preview all 10 visual families across slides, infographics, and videos.
+        </p>
+      </div>
+
+      <!-- The 10-Card Swiss Horizontal Accordion Folio (Desktop) / 60fps Swipe Peek-Card Carousel (Mobile) -->
+      <div class="folio-deck-shell">
+        <div class="mobile-color-rail" id="mobileColorRail" role="tablist" aria-label="Jump to any of the 10 visual families"></div>
+        <div class="folio-accordion" id="folioAccordion" role="region" aria-label="10 Swiss Visual Family Accordion Folio"></div>
+
+        <!-- Sleek Controls Bar Under Folio -->
+        <div class="folio-controls-bar">
+          <div class="folio-ctrl-left">
+            <button class="folio-nav-btn" id="folioPrevBtn" type="button" aria-label="Previous family">&larr;</button>
+            <div class="folio-dots" id="folioDots" role="tablist" aria-label="Jump to family card"></div>
+            <button class="folio-nav-btn" id="folioNextBtn" type="button" aria-label="Next family">&rarr;</button>
+            <span class="folio-counter mono" id="folioCounter">01 / 10 · PRINT</span>
+          </div>
+
+          <div class="folio-ctrl-right">
+            <span class="mobile-swipe-hint mono" aria-hidden="true">SWIPE &larr; / &rarr; OR TAP ANY TAB</span>
+            <button class="folio-auto-btn" id="folioAutoBtn" type="button" aria-pressed="true">
+              <span class="auto-dot" aria-hidden="true"></span>
+              <span id="folioAutoLbl">Auto-tour</span>
+            </button>
+            <a class="btn-solid sm" href="#quickstart">30-Second Setup</a>
+            <a class="btn-ghost sm" href="#worlds">Browse All 39 &darr;</a>
+          </div>
+        </div>
+      </div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================================================================
+         ACT 2: ARCHITECTURE (3 ARCHITECTURAL FIGURES: Fig 0.1 - 0.3)
+         ================================================================ -->
+    <section class="rail-frame rail-section arch-section reveal-section" id="architecture" aria-labelledby="archHeading">
+      <div class="section-intro-centered">
+        <h2 class="two-tone-statement" id="archHeading">
+          <strong>Simple enough for anyone.</strong>
+          <span>Pick a look you love, drop one small style file next to your notes, and let Gemini Notebook do the rest.</span>
+        </h2>
+      </div>
+
+      <div class="figures-grid">
+        <article class="figure-card reveal-stagger" style="--stagger:0">
+          <div class="figure-tag mono">01 · ONE STYLE FILE</div>
+          <div class="figure-stat"><span id="heroStyleFilesTotal" data-count-target="39">39</span> <span class="stat-unit">&rarr; 6</span></div>
+          <h3 class="figure-title">1 style file works everywhere</h3>
+          <p class="figure-copy">
+            Check two boxes on the left: your notes plus one ready-made style file. Create Infographics, Slide Decks, vertical Shorts, and widescreen Videos in the exact same look.
+          </p>
+        </article>
+
+        <article class="figure-card reveal-stagger" style="--stagger:1">
+          <div class="figure-tag mono">02 · REAL EXAMPLES</div>
+          <div class="figure-stat" id="heroRenderTotal" data-count-target="1872">1,872</div>
+          <h3 class="figure-title">tested real outputs</h3>
+          <p class="figure-copy">
+            Tried on 8 totally different topics, from plant cells and volcanoes to ancient history and business. Every example is a real Gemini Notebook creation checked by hand.
+          </p>
+        </article>
+
+        <article class="figure-card reveal-stagger" style="--stagger:2">
+          <div class="figure-tag mono">03 · FREE &amp; ORIGINAL</div>
+          <div class="figure-stat">100%</div>
+          <h3 class="figure-title">original art looks</h3>
+          <p class="figure-copy">
+            No copyrighted characters or copied artists. Each style simply describes colors, textures, brushwork, and lighting so it fits naturally onto whatever topic you are learning.
+          </p>
+        </article>
+      </div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================================================================
+         ACT 3: 30-SECOND QUICKSTART (2-COLUMN DEVELOPER SPLIT)
+         ================================================================ -->
+    <section class="rail-frame rail-section quickstart-section reveal-section" id="quickstart" aria-labelledby="quickstartHeading">
+      <div class="section-intro-centered">
+        <h2 class="section-h2" id="quickstartHeading">Try it in 30 seconds</h2>
+        <p class="section-lead">
+          Upload your notes and one style file. Check just those two boxes, pick what you want to make, and paste the short prompt below.
+        </p>
+      </div>
+
+      <div class="quickstart-split">
+        <!-- Left: Mode Prompt Terminal Card -->
+        <div class="code-panel reveal-stagger" style="--stagger:0">
+          <div class="code-panel-head">
+            <div class="code-tabs" id="qsModeTabs" role="tablist" aria-label="Quickstart Studio mode tabs">
+              <button class="code-tab active" data-qs-fmt="detailed_deck" type="button">Detailed Slides</button>
+              <button class="code-tab" data-qs-fmt="deck" type="button">Presenter</button>
+              <button class="code-tab" data-qs-fmt="infographic" type="button">Infographic</button>
+              <button class="code-tab" data-qs-fmt="short" type="button">9:16 Short</button>
+              <button class="code-tab" data-qs-fmt="cinematic" type="button">Cinematic</button>
+            </div>
+            <button class="code-copy-icon" id="qsCopyPromptBtn" type="button" title="Copy trigger prompt">Copy</button>
+          </div>
+          <div class="code-panel-body">
+            <div class="qs-steps-mini mono">
+              <span>01 Upload topic + <strong id="qsFileRef">01_ukiyoe_edo_woodblock.md</strong></span>
+              <span>02 Check ONLY those 2 sources &rarr; <strong id="qsClickPath">Studio &rarr; Slide Deck &rarr; Detailed</strong></span>
+              <span>03 Paste this prompt (for Shorts/Cinematics, toggle <strong>Review producer notes</strong> ON &rarr; paste Producer Notes &rarr; <strong>Proceed</strong>):</span>
+            </div>
+            <pre class="code-pre" id="qsPromptPre"></pre>
+          </div>
+          <div class="code-panel-foot">
+            <label class="mono qs-style-lbl" for="qsStyleSelect">PREVIEW WORLD:</label>
+            <select class="qs-style-select" id="qsStyleSelect"></select>
+          </div>
+        </div>
+
+        <!-- Right: Live Unified .md File Preview -->
+        <div class="code-panel reveal-stagger" style="--stagger:1">
+          <div class="code-panel-head">
+            <span class="code-filename mono" id="qsMdFilename">styles/01_ukiyoe_edo_woodblock.md</span>
+            <div class="code-head-actions">
+              <button class="code-copy-icon" id="qsCopyMdBtn" type="button">Copy .md</button>
+              <button class="code-copy-icon" id="qsDownloadMdBtn" type="button">Download</button>
+            </div>
+          </div>
+          <div class="code-panel-body md-preview-body">
+            <pre class="code-pre md-pre" id="qsMdPreview"></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- Meta Explainer: Built With Gemini Notebook Itself (9:16 Short + 16:9 Infographic) -->
+      <div class="meta-explainer-band reveal-stagger" style="--stagger:2" id="metaExplainer">
+        <div class="meta-explainer-head">
+          <span class="meta-explainer-kicker mono">MADE WITH GEMINI NOTEBOOK ITSELF · CUSTOM STYLE #40</span>
+          <h3 class="meta-explainer-title">Watch how it works in 60 seconds</h3>
+          <p class="meta-explainer-sub">
+            We gave our own simple How-To guide to the Style Builder, asked it to invent a warm new look (<strong>Sunlit Paper-Craft &amp; Cozy Gouache Studio</strong>), and let Gemini Notebook create this 1-minute phone video, one-page guide, and widescreen walkthrough.
+          </p>
+        </div>
+        <div class="meta-explainer-grid">
+          <div class="meta-video-card">
+            <div class="meta-card-bar mono">
+              <span>9:16 VIDEO SHORT · 1:04</span>
+              <span>HOW TO GIVE GEMINI NOTEBOOK ANY ART STYLE</span>
+            </div>
+            <div class="meta-video-shell">
+              <video class="meta-short-video" controls playsinline preload="metadata" poster="./assets/meta_explainer_short_poster.jpg">
+                <source src="./assets/meta_explainer_short.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video playback.
+              </video>
+            </div>
+          </div>
+          <div class="meta-visuals-col">
+            <div class="meta-graphic-card">
+              <div class="meta-card-bar mono">
+                <span>16:9 VISUAL GUIDE · 3 EASY STEPS</span>
+                <a class="meta-open-link" href="./assets/meta_explainer_infographic.jpg" target="_blank" rel="noopener">Full Size &nearr;</a>
+              </div>
+              <a class="meta-graphic-frame" href="./assets/meta_explainer_infographic.jpg" target="_blank" rel="noopener">
+                <img src="./assets/meta_explainer_infographic.jpg" alt="Style Gemini Notebook in 3 Easy Steps 16:9 Infographic in warm sunlit paper-craft studio art" loading="lazy" />
+              </a>
+            </div>
+            <div class="meta-graphic-card meta-cine-card">
+              <div class="meta-card-bar mono">
+                <span>16:9 CINEMATIC VIDEO · 3:49</span>
+                <span>STYLING THE NOTEBOOK: A VISUAL GUIDE</span>
+              </div>
+              <div class="meta-cine-row">
+                <img class="meta-cine-thumb" src="./assets/meta_explainer_cinematic_poster.jpg" alt="Still frame from the 3:49 widescreen video showing paper-craft color swatches and visual styles" loading="lazy" />
+                <div class="meta-cine-copy">
+                  <p>One newly generated style file (<code>40_warm_sunlit_paper_studio.md</code>) powered all 6 Gemini Notebook outputs in the exact same cozy paper-craft style: two infographics, two slide decks, the 1:04 Short, and this 3:49 widescreen walkthrough.</p>
+                  <div class="meta-cine-actions">
+                    <a class="btn-outline mono" href="https://github.com/bevelez/gemini-notebook-secret-menu/blob/main/HOW_TO_AND_FAQ.md" target="_blank" rel="noopener">Read How-To &amp; FAQ &nearr;</a>
+                    <a class="btn-outline mono" href="#compiler">Make Your Own Style &darr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tested Examples Summary Strip -->
+      <div id="telemetryBuildStrip" class="telemetry-strip"><span><strong>100% Tested Real Creations</strong> · <strong>1,872 / 1,872</strong> verified examples across all 39 styles, 8 topics, and 6 outputs · <a href="https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit" target="_blank" rel="noopener noreferrer" style="color:var(--accent-gold,#f0c86e);text-decoration:underline;text-underline-offset:3px;"><strong>Open 42-Slide Interactive Vault (1,872 Live Links) &nearr;</strong></a></span></div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================================================================
+         ACT 4: FULL 39-WORLD INTERACTIVE CATALOG (BY 10 SWISS FAMILIES)
+         ================================================================ -->
+    <section class="rail-frame rail-section worlds-section reveal-section" id="worlds" aria-labelledby="worldsHeading">
+      <div class="section-intro-centered">
+        <div class="section-kicker mono">FREE LIBRARY · 1-CLICK COPY &amp; DOWNLOAD</div>
+        <h2 class="section-h2" id="worldsHeading">Pick from 39 ready-made styles</h2>
+        <p class="section-lead">
+          Browse by visual family or search for any mood, art style, or color. Tap any card to preview all 6 output types and grab the file in one click.
+        </p>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="catalog-toolbar" id="catalogToolbar">
+        <div class="family-filter-scroll" id="familyFilters" role="tablist" aria-label="Filter styles by visual family"></div>
+        <div class="catalog-search-wrap">
+          <input
+            class="catalog-search"
+            id="searchInput"
+            type="search"
+            placeholder="Search 39 styles by look, mood, or color..."
+            aria-label="Search visual styles"
+          />
+          <span class="catalog-count mono" id="catalogMatchCount">39 styles + Make Your Own</span>
+        </div>
+      </div>
+
+      <!-- Dynamic 39-World Cards Grouped by the 10 Swiss Families -->
+      <div class="worlds-catalog" id="worldsCatalog"></div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================================================================
+         ACT 5: THE PROOF ROOM (TABS: 8-TOPIC STRESS, 39x6 MATRIX, FIXES, SAFEGUARDS)
+         ================================================================ -->
+    <section class="rail-frame rail-section proof-section reveal-section" id="proof" aria-labelledby="proofHeading">
+      <div class="section-intro-centered">
+        <div class="section-kicker mono">REAL EXAMPLES · <span id="proofCountBadge">1,872</span> TESTED OUTPUTS</div>
+        <h2 class="section-h2" id="proofHeading">One style file. Any topic.</h2>
+        <p class="section-lead">
+          See how the exact same style file transforms completely different subjects, browse all 39 styles side by side, and check the simple tips that keep everything looking sharp.
+        </p>
+      </div>
+
+      <div class="proof-tabs-bar" id="proofTabsBar" role="tablist" aria-label="Real example views">
+        <button class="proof-tab active" data-proof-tab="domains" type="button">1 Style x 8 Topics</button>
+        <button class="proof-tab" data-proof-tab="ab" type="button">Compare 2 Topics</button>
+        <button class="proof-tab" data-proof-tab="matrix" type="button">All 39 Styles</button>
+        <button class="proof-tab" data-proof-tab="safeguards" type="button">Tips &amp; Before/After</button>
+      </div>
+
+      <!-- Proof Panel 1: Exhibit A (#09 across 8 topics x 6 modes) -->
+      <div class="proof-panel active" id="proofPanel-domains">
+        <div class="proof-subbar">
+          <div class="proof-subbar-copy">
+            <span class="mono proof-sub-kicker">EXHIBIT A · WORLD #09 RETRO SPACE SCREENPRINT</span>
+            <p>One file tested across Biology, Geology, Ancient History, Open-World Design, Hero Physics, Neuroscience, Deep Space, and SaaS PLG.</p>
+          </div>
+          <div class="domain-pills-row" id="exhibitTopicTabs"></div>
+        </div>
+        <div class="proof-6-grid" id="exhibitStageGrid"></div>
+      </div>
+
+      <!-- Proof Panel 2: A/B Opposite Domain Switch for ANY of the 39 Worlds -->
+      <div class="proof-panel" id="proofPanel-ab">
+        <div class="proof-subbar">
+          <div class="ab-picker-row">
+            <label class="mono ab-label" for="abStyleSelect">SELECT WORLD</label>
+            <select class="ab-select" id="abStyleSelect"></select>
+          </div>
+          <div class="domain-pills-row" id="abDomainBtns"></div>
+        </div>
+        <div class="proof-6-grid" id="abStageGrid"></div>
+      </div>
+
+      <!-- Proof Panel 3: Full 39 x 6 Studio Matrix -->
+      <div class="proof-panel" id="proofPanel-matrix">
+        <div class="proof-subbar">
+          <div class="proof-subbar-copy">
+            <span class="mono proof-sub-kicker">ALL 39 WORLDS x 6 NATIVE STUDIO MODES</span>
+            <p>Tap any thumbnail to open its full unedited render, unified markdown spec, and Studio trigger prompt.</p>
+          </div>
+          <div class="domain-pills-row">
+            <button class="domain-pill active" id="matrixModeBase" type="button">Domain A (Primary)</button>
+            <button class="domain-pill" id="matrixModeAdv" type="button">Domain B (Opposite)</button>
+          </div>
+        </div>
+        <div class="matrix-scroll-shell">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Visual World</th>
+                <th>Std Info</th>
+                <th>Detailed Info</th>
+                <th>Presenter</th>
+                <th>Detailed Slides</th>
+                <th>9:16 Short</th>
+                <th>Cinematic</th>
+              </tr>
+            </thead>
+            <tbody id="matrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Proof Panel 4: Empirical Craft Safeguards & Before/After Gallery -->
+      <div class="proof-panel" id="proofPanel-safeguards">
+        <div class="safeguards-grid" id="rulesGrid"></div>
+        <div class="ba-section-head">
+          <span class="mono proof-sub-kicker">BEFORE &amp; AFTER DIAGNOSTIC RECEIPTS</span>
+        </div>
+        <div class="ba-grid" id="baGrid"></div>
+      </div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================================================================
+         ACT 6: SLOT #40 — CUSTOM STYLE COMPILER (FAMILY 10 SAGE)
+         ================================================================ -->
+    <section class="rail-frame rail-section compiler-section reveal-section" id="compiler" aria-labelledby="compilerHeading">
+      <div class="compiler-banner">
+        <div class="compiler-banner-left">
+          <span class="compiler-pill mono">MAKE YOUR OWN STYLE · SLOT #40</span>
+          <h2 class="compiler-h2" id="compilerHeading">Describe any look and turn it into a reusable style.</h2>
+          <p class="compiler-lead">
+            Want a look we did not include? Drop a picture, a favorite art era, or a short description into the Style Builder chat and it writes one ready-to-use style file for all 6 Studio formats in a single reply.
+          </p>
+          <div class="compiler-ctas">
+            <a class="compiler-btn-solid" id="forgePrimaryCta" href="https://github.com/bevelez/gemini-notebook-secret-menu/tree/main/style_forge_notebook" target="_blank" rel="noopener noreferrer">Get the Style Builder Files &nearr;</a>
+            <button class="compiler-btn-ghost" id="copyCustomInstrBtn" type="button">Copy Chat Instructions</button>
+          </div>
+        </div>
+
+        <div class="compiler-diagram-box mono" aria-label="How the Style Builder works">
+          <div class="diag-node">ANY PICTURE, MOOD, OR ART ERA</div>
+          <div class="diag-arrow">&darr;</div>
+          <div class="diag-core">STYLE BUILDER CHAT (5 STARTER FILES)</div>
+          <div class="diag-arrow">&darr;</div>
+          <div class="diag-node">1 READY-TO-USE STYLE FILE &rarr; ALL 6 FORMATS</div>
+        </div>
+      </div>
+
+      <div class="compiler-content-grid">
+        <div class="compiler-col">
+          <div class="compiler-col-head">
+            <span class="mono">6 EXAMPLE MESSAGES TO TRY IN CHAT</span>
+          </div>
+          <div class="starter-prompts-list" id="forgePromptsList"></div>
+        </div>
+
+        <div class="compiler-col">
+          <div class="compiler-col-head">
+            <span class="mono">READY-TO-UPLOAD STYLE BUILDER FILES</span>
+          </div>
+          <div class="compiler-files-list" id="forgeFilesGrid"></div>
+        </div>
+      </div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================================================================
+         ACT 7: STEP-BY-STEP HOW-TO & FAQ GUIDE
+         ================================================================ -->
+    <section class="rail-frame rail-section faq-section reveal-section" id="faq" aria-labelledby="faqHeading">
+      <div class="section-intro-centered">
+        <div class="section-kicker mono">EASY WALKTHROUGH · 30 SECONDS</div>
+        <h2 class="section-h2" id="faqHeading">How-To &amp; FAQ</h2>
+        <p class="section-lead">
+          Everything you need to try any of the 39 styles, get great results on videos with <strong>Review producer notes</strong>, or make your own style in chat.
+        </p>
+      </div>
+
+      <div class="howto-strip">
+        <div class="howto-card reveal-stagger" style="--stagger:0">
+          <div class="howto-num mono">STEP 01</div>
+          <h3>Upload Notes + 1 Style</h3>
+          <p>Click <strong>+ Sources &rarr; Upload files</strong> in Gemini Notebook and add your PDF, article, or link plus ONE style file from this site.</p>
+        </div>
+        <div class="howto-card reveal-stagger" style="--stagger:1">
+          <div class="howto-num mono">STEP 02</div>
+          <h3>Check Just 2 Boxes</h3>
+          <p>On the left, check your notes and strictly ONE style file. That tells Gemini Notebook to use your notes for facts and the style file for visuals.</p>
+        </div>
+        <div class="howto-card reveal-stagger" style="--stagger:2">
+          <div class="howto-num mono">STEP 03</div>
+          <h3>Paste Prompt &amp; Generate</h3>
+          <p>Click <strong>Infographic</strong>, <strong>Slide Deck</strong>, or <strong>Video Overview</strong>, paste the short 2-sentence prompt from the style card, and click <strong>Generate now</strong>.</p>
+        </div>
+        <div class="howto-card reveal-stagger" style="--stagger:3">
+          <div class="howto-num mono">STEP 04 (VIDEOS)</div>
+          <h3>Use Review Producer Notes</h3>
+          <p>For <strong>Shorts</strong> and <strong>Cinematic</strong> videos, flip <strong>Review producer notes</strong> ON. When <strong>Review</strong> pops up, paste the follow-up note and click <strong>Proceed</strong>.</p>
+        </div>
+      </div>
+
+      <div class="faq-grid">
+        <details class="faq-item" open>
+          <summary>Do I need a paid plan, or does this work on Free and Pro?</summary>
+          <p>It works on <strong>Free, Pro, and Ultra</strong> plans. Every tier of Gemini Notebook lets you upload style files under Sources, check boxes, customize Studio creations, and flip on <strong>Review producer notes</strong>. Daily limits depend on your plan.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What is "Review producer notes" and why should I turn it on for videos?</summary>
+          <p>When you flip <strong>Review producer notes</strong> ON before making a video, Gemini Notebook pauses for a moment after planning its scenes and gives you a quick feedback box before <strong>Proceed</strong>. Pasting our short follow-up note there keeps every scene in your chosen art style from start to finish instead of drifting into plain slides or stock photos.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do I need to know how to code or edit these files?</summary>
+          <p>Not at all. Each style is a standalone, ready-to-use text file. Download it, upload it next to your notes, and copy-paste the short prompt from any style card on this site (or right from the bottom of the file).</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Will Gemini Notebook talk about the style file in my slides or video?</summary>
+          <p>No. Every style file starts and ends with a clear reminder telling Gemini Notebook to use it strictly for visuals and mood, so all facts and spoken narration come 100% from your own notes.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I invent my own custom style?</summary>
+          <p>Create a fresh notebook, upload the 5 Style Builder files from GitHub, and paste the short chat instructions into <strong>Configure Chat &rarr; Custom</strong>. Then simply describe any look you love in plain English (or drop in an image), and it writes a ready-to-use style file plus copy-paste prompts in one reply.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I use these style files with Gemini Notebook's Comic mode?</summary>
+          <p>Gemini Notebook's built-in <strong>Comic</strong> mode already has its own dedicated styles (<strong>Default</strong>, <strong>Watercolor</strong>, <strong>Kawaii</strong>, and <strong>Fantasy</strong>). For Comics, just uncheck these style files, pick a built-in Comic preset, and use the prompt box to describe the story and key facts you want to cover.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What if a vertical Short video drifts out of my chosen style?</summary>
+          <p>Double-check two quick things: (1) <strong>Review producer notes</strong> was switched ON before clicking <strong>Generate now</strong>, and (2) you pasted our follow-up note into the Studio <strong>Producer notes</strong> feedback box before clicking <strong>Proceed</strong>. On history topics, adding a quick line at the top naming a bright modern or anime look also helps keep it from switching into an old-book look.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I keep all 39 style files inside one notebook?</summary>
+          <p>Yes! Leave them unchecked by default, check just ONE style file alongside your notes right before clicking <strong>Generate now</strong>, and uncheck it afterward so your next creation starts fresh.</p>
+        </details>
+      </div>
+
+      <div class="faq-foot-cta">
+        <a class="compiler-btn-ghost" href="https://github.com/bevelez/gemini-notebook-secret-menu/blob/main/HOW_TO_AND_FAQ.md" target="_blank" rel="noopener noreferrer">Read Full How-To &amp; FAQ on GitHub &nearr;</a>
+        <a class="compiler-btn-ghost" href="https://github.com/bevelez/gemini-notebook-secret-menu/blob/main/TIPS_AND_TRICKS.md" target="_blank" rel="noopener noreferrer">Read Empirical Tips &amp; Comic Guide &nearr;</a>
+      </div>
+
+      <span class="rivet rivet-bl" aria-hidden="true"></span>
+      <span class="rivet rivet-br" aria-hidden="true"></span>
+    </section>
+
+  </main>
+
+  <!-- ================================================================
+       ARCHITECTURAL FOOTER
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="rail-frame footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a class="brand-wordmark" href="#top">
+            <span class="brand-light">Style</span><span class="brand-bold">Compiler</span>
+          </a>
+          <p class="footer-tagline">Understand anything. In any style. One markdown file powering all 6 Gemini Notebook Studio modes.</p>
+          <a class="status-pill mono" href="#proof">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="footerStatusText">39 Worlds · Live Receipts Verified</span>
+          </a>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="mono">Sections</h4>
+          <a href="#folio">10-Card Folio</a>
+          <a href="#architecture">How It Works</a>
+          <a href="#quickstart">30-Second Quickstart</a>
+          <a href="#worlds">All 39 Visual Worlds</a>
+          <a href="#proof">Proof &amp; 39 x 6 Matrix</a>
+          <a href="#compiler">Slot #40 Style Compiler</a>
+          <a href="#faq">How-To &amp; FAQ Guide</a>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="mono">Craft Families</h4>
+          <div class="footer-fam-links" id="footerFamilyLinks"></div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="mono">Resources</h4>
+          <a href="https://github.com/bevelez/gemini-notebook-secret-menu" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <a href="https://github.com/bevelez/gemini-notebook-secret-menu/blob/main/HOW_TO_AND_FAQ.md" target="_blank" rel="noopener noreferrer">Step-by-Step How-To &amp; FAQ</a>
+          <a href="https://github.com/bevelez/gemini-notebook-secret-menu/blob/main/TIPS_AND_TRICKS.md" target="_blank" rel="noopener noreferrer">Tips, Tricks &amp; Comic Guide</a>
+          <a href="https://github.com/bevelez/gemini-notebook-secret-menu/tree/main/styles" target="_blank" rel="noopener noreferrer">All 39 Unified .md Files</a>
+          <a href="https://x.com/bevelez" target="_blank" rel="noopener noreferrer">Brandon Velez (@bevelez)</a>
+          <a href="https://bevelez.ai" target="_blank" rel="noopener noreferrer">bevelez.ai</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Open source. Project by <strong>Brandon Velez</strong> (<a href="https://x.com/bevelez" target="_blank" rel="noopener noreferrer">@bevelez</a>). Views and creations are my own.</span>
+        <span class="mono footer-tech">Gemini Notebook · 1 File &rarr; 6 Modes · Built with Gemini 4 Neon</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       WORLD INSPECTION MODAL (DESKTOP DIALOG / MOBILE SLIDE-UP SHEET)
+       ================================================================ -->
+  <div class="modal-backdrop" id="boothModal" role="dialog" aria-modal="true" aria-labelledby="boothTitle">
+    <div class="modal-sheet" id="boothSheet">
+      <div class="modal-accent-bar" id="boothAccentBar"></div>
+      <div class="sheet-handle-row" id="sheetHandleRow" aria-hidden="true"><span class="sheet-handle-pill"></span></div>
+      <div class="modal-head">
+        <div>
+          <div class="modal-kicker mono" id="boothKicker">WORLD #01 · PRINT &amp; WOODBLOCK</div>
+          <h3 class="modal-title" id="boothTitle">Ukiyo-e Edo Woodblock</h3>
+        </div>
+        <button class="modal-close" id="boothClose" type="button" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-visual-col">
+          <div class="modal-mode-tabs" id="boothFormatTabs">
+            <button class="modal-fmt-tab" data-fmt="infographic" type="button">Std Info</button>
+            <button class="modal-fmt-tab" data-fmt="detailed_infographic" type="button">Detailed Info</button>
+            <button class="modal-fmt-tab" data-fmt="deck" type="button">Presenter</button>
+            <button class="modal-fmt-tab" data-fmt="detailed_deck" type="button">Detailed Slides</button>
+            <button class="modal-fmt-tab" data-fmt="short" type="button">9:16 Short</button>
+            <button class="modal-fmt-tab" data-fmt="cinematic" type="button">Cinematic</button>
+          </div>
+
+          <div class="modal-domain-row">
+            <button class="domain-pill active" id="boothDomA" type="button">Domain A</button>
+            <button class="domain-pill" id="boothDomB" type="button">Domain B</button>
+          </div>
+
+          <div class="modal-img-frame" id="boothImgFrame">
+            <img id="boothImg" src="" alt="Verified Studio capture" />
+          </div>
+
+          <div class="modal-img-meta">
+            <div>
+              <div class="modal-artifact-title" id="boothArtifactTitle">Artifact Title</div>
+              <div class="modal-audit-note mono" id="boothAuditNote">Verified Live Studio Capture</div>
+            </div>
+            <div id="boothLiveLinkSlot"></div>
+          </div>
+
+          <div class="modal-swatches" id="boothSwatches"></div>
+        </div>
+
+        <div class="modal-recipe-col">
+          <div class="recipe-box" id="ticketStep1">
+            <div class="recipe-box-head">
+              <span class="mono">STEP 01 · UPLOAD UNIFIED STYLE FILE</span>
+              <span class="step-badge mono" id="step1Check">1 file &rarr; 6 modes</span>
+            </div>
+            <div class="recipe-filename mono" id="ticketFilename">01_ukiyoe_edo_woodblock.md</div>
+            <p class="recipe-hint">Upload alongside your topic notes. Check only those two sources.</p>
+            <div class="recipe-btn-row">
+              <button class="btn-solid sm" id="copyMdBtn" type="button">Copy Full .md</button>
+              <button class="btn-ghost sm" id="downloadMdBtn" type="button">Download .md</button>
+            </div>
+            <details class="raw-md-details">
+              <summary class="mono">Inspect raw markdown</summary>
+              <pre class="raw-md-pre" id="ticketRawMd"></pre>
+            </details>
+          </div>
+
+          <div class="recipe-box" id="ticketStep2">
+            <div class="recipe-box-head">
+              <span class="mono">STEP 02 · PASTE TRIGGER PROMPT</span>
+              <span class="step-badge mono" id="step2Check">Studio</span>
+            </div>
+            <div class="recipe-path mono" id="ticketStudioPath">Studio &rarr; Slide Deck &rarr; Detailed Deck</div>
+            <pre class="prompt-pre" id="ticketFocusPrompt"></pre>
+            <div class="recipe-btn-row">
+              <button class="btn-solid sm" id="copyPromptBtn" type="button">Copy Trigger Prompt</button>
+              <span class="mono fmt-tag" id="ticketFmtBadge">16:9 Detailed Slides</span>
+            </div>
+          </div>
+
+          <div class="recipe-box" id="ticketNotesBox" style="display:none;">
+            <div class="recipe-box-head">
+              <span class="mono">STEP 03 · REVIEW PRODUCER NOTES (VIDEO)</span>
+              <span class="step-badge mono">Optional lock</span>
+            </div>
+            <pre class="prompt-pre" id="ticketNotesPre"></pre>
+            <div class="recipe-btn-row">
+              <button class="btn-ghost sm" id="copyNotesBtn" type="button">Copy Producer Notes</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./catalog_data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
