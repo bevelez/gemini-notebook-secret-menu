@@ -8,7 +8,7 @@
 
 `39 visual styles` · `10 craft families` · `6 native Studio outputs` · `1,872 tested creations` · `Free & Open`
 
-[**Interactive Gallery (`bevelez.ai`)**](https://bevelez.ai/gemini-notebook-secret-menu/) &nbsp;·&nbsp; [**1,872 Live Examples Vault**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) &nbsp;·&nbsp; [**How-To & FAQ**](HOW_TO_AND_FAQ.md) &nbsp;·&nbsp; [**Tips & Tricks**](TIPS_AND_TRICKS.md) &nbsp;·&nbsp; [**Style Builder (`#40`)**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720)
+[**1,872 Live Examples Vault**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) &nbsp;·&nbsp; [**Watch 3:49 How-To Video**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720/artifact/9eabc857-5e0f-486c-8f51-36247c861bbc) &nbsp;·&nbsp; [**Interactive Gallery (`bevelez.ai`)**](https://bevelez.ai/gemini-notebook-secret-menu/) &nbsp;·&nbsp; [**Style Builder (`#40`)**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720)
 
 </div>
 
@@ -51,20 +51,16 @@ Each style in [`styles/`](styles/) is **one standalone `.md` file** that transfo
 
 ---
 
-## Click Through 1,872 Live Examples Inside Gemini Notebook
+## Tap Through 1,872 Live Examples & Watch How It Works
 
-Every style below was tested across **8 different topics** and **all 6 Studio modes** (`39 x 8 x 6 = 1,872` real creations). Explore the interactive showcase on [**bevelez.ai**](https://bevelez.ai/gemini-notebook-secret-menu/) or open the [**42-Slide Interactive Vault (Google Slides)**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) to tap any style and topic and launch it directly inside your own Gemini Notebook app.
+- **Tap any of the 1,872 real creations:** Open the [**42-Slide Interactive Vault (Google Slides)**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) to pick any style and topic and launch it directly inside Gemini Notebook.
+- **Watch the visual walkthrough (made inside Gemini Notebook itself):** [**3:49 Cinematic Overview**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720/artifact/9eabc857-5e0f-486c-8f51-36247c861bbc) · [**1:04 Video Short**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720/artifact/ef6a0da8-d2f6-48a0-8175-c39c986ba817) · [**Interactive Gallery (`bevelez.ai`)**](https://bevelez.ai/gemini-notebook-secret-menu/)
 
----
-
-## Use Any Style in 3 Steps
-
-1. **Upload your notes + one style file:** In Gemini Notebook, click **`+ Sources -> Upload files`** and add your PDF, doc, article, or link alongside any **one** `.md` file from [`styles/`](styles/).
-2. **Check only two boxes (`2 sources selected`):** Select your notes and your one style file.
-3. **Generate in Studio:** Pick **Infographic** (`Landscape`), **Slide Deck** (`Default`), or **Video Overview** (`Short` or `Cinematic`), paste the short prompt at the bottom of the style file, and click **`Generate now`**.
-   - *For Shorts & Cinematic Videos:* Toggle **`Review producer notes`** ON before generating. When the blue **`Review`** button appears, paste the short follow-up note from the style file and click **`Proceed`**.
-
-Read the full walkthrough in [`HOW_TO_AND_FAQ.md`](HOW_TO_AND_FAQ.md) and quick creative tips (including native **Comic** tips) in [`TIPS_AND_TRICKS.md`](TIPS_AND_TRICKS.md).
+<div align="center">
+  <a href="https://bevelez.ai/gemini-notebook-secret-menu/#showcase">
+    <img src="docs/assets/meta_explainer_infographic.jpg" alt="Style Gemini Notebook in 3 Easy Steps Visual Infographic" width="100%" />
+  </a>
+</div>
 
 ---
 
@@ -93,6 +89,17 @@ Want a look that is not in the 39 styles above? Open the [**Public Style Builder
 
 ---
 
+## How to Use Any Style (3 Simple Steps)
+
+1. **Upload your notes + one style file:** In Gemini Notebook, click **`+ Sources -> Upload files`** and add your PDF, doc, article, or link alongside any **one** `.md` file from [`styles/`](styles/).
+2. **Check only two boxes (`2 sources selected`):** Select your notes and your one style file.
+3. **Generate in Studio:** Pick **Infographic** (`Landscape`), **Slide Deck** (`Default`), or **Video Overview** (`Short` or `Cinematic`), paste the short prompt at the bottom of the style file, and click **`Generate now`**.
+   - *For Shorts & Cinematic Videos:* Toggle **`Review producer notes`** ON before generating. When the blue **`Review`** button appears, paste the short follow-up note from the style file and click **`Proceed`**.
+
+Read the full walkthrough in [`HOW_TO_AND_FAQ.md`](HOW_TO_AND_FAQ.md) and quick creative tips (including native **Comic** tips) in [`TIPS_AND_TRICKS.md`](TIPS_AND_TRICKS.md).
+
+---
+
 ## Credits
 
-Created by **Brandon Velez** ([@bevelez](https://x.com/bevelez) · [bevelez.ai](https://bevelez.ai)), GTM & Growth TPM on Gemini Notebook. Built with **Gemini 4 Neon inside Antigravity**. Hat tip to `@serenakeyitan` and `@YamilAyma` for early visual-prompt inspiration. *Project by @bevelez; views and creations are my own.*
+Created by **Brandon Velez** ([@bevelez](https://x.com/bevelez) · [bevelez.ai](https://bevelez.ai)), GTM & Growth TPM on Gemini Notebook. Built with **Gemini 4 inside Antigravity**. *Project by @bevelez; views and creations are my own.*

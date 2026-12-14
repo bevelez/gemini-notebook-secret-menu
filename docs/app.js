@@ -312,7 +312,7 @@
       return `
         <div class="fe-art-tile" style="--t-idx:${tIdx}" data-open-style="${s.id}" data-open-fmt="${activeFmt}">
           <div class="fe-tile-img-wrap ${activeFmt === "short" ? "is-short" : ""}">
-            <img src="${esc(safeImg(rec))}" alt="${esc(s.name)}" loading="${idx === state.folioIdx ? "eager" : "lazy"}" />
+            <img src="${esc(safeImg(rec))}" alt="${esc(s.name)}" loading="eager" />
             <button class="fe-tile-quick-copy" data-folio-copy-md="${s.id}" type="button">Copy .md</button>
           </div>
           <div class="fe-tile-meta">
@@ -376,7 +376,7 @@
             <span class="spine-pill">${f.pill}</span>
           </div>
           <div class="spine-peek">
-            <img src="${esc(safeImg(peekRec))}" alt="" loading="lazy" />
+            <img src="${esc(safeImg(peekRec))}" alt="" loading="eager" />
           </div>
         </div>
 
@@ -687,17 +687,34 @@
       requestAnimationFrame(step);
     }
 
+    const revealEl = (el) => {
+      if (!el) return;
+      el.classList.add("in-view");
+      el.querySelectorAll("[data-count-target]").forEach(animateCounter);
+    };
+
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("in-view");
-          entry.target.querySelectorAll("[data-count-target]").forEach(animateCounter);
+          revealEl(entry.target);
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.14 });
+    }, { threshold: 0.01, rootMargin: "80px 0px 80px 0px" });
 
-    $$(".reveal-section").forEach((sec) => io.observe(sec));
+    $$(".reveal-section").forEach((sec) => {
+      const r = sec.getBoundingClientRect();
+      if (r.top < window.innerHeight + 80) {
+        revealEl(sec);
+      } else {
+        io.observe(sec);
+      }
+    });
+
+    window.addEventListener("hashchange", () => {
+      const target = location.hash ? $(location.hash) : null;
+      if (target) revealEl(target.closest(".reveal-section") || target);
+    });
   }
 
   /* ========================================================================
@@ -1086,6 +1103,16 @@
     $("#qsMdFilename").textContent = "styles/" + fObj.filename;
     $("#qsMdPreview").textContent = getMdContent(s, fObj);
 
+    const vBox = $("#qsVideoNoteBox");
+    if (vBox) {
+      if (fObj.producer_notes_override && (state.qsFmt === "short" || state.qsFmt === "cinematic")) {
+        vBox.style.display = "";
+        if ($("#qsNotesPre")) $("#qsNotesPre").textContent = fObj.producer_notes_override;
+      } else {
+        vBox.style.display = "none";
+      }
+    }
+
     $$("#qsModeTabs .code-tab").forEach((b) => b.classList.toggle("active", b.dataset.qsFmt === state.qsFmt));
   }
 
@@ -1099,8 +1126,17 @@
     $("#qsCopyPromptBtn").addEventListener("click", () => {
       const s = getStyle(state.qsStyleId);
       const fObj = s.formats[state.qsFmt] || s.formats.deck;
-      copyText(fObj.focus_prompt, "Copied " + FORMAT_META[state.qsFmt].short + " trigger prompt!");
+      copyText(fObj.focus_prompt, "Copied " + FORMAT_META[state.qsFmt].short + " prompt!");
     });
+    if ($("#qsCopyNotesBtn")) {
+      $("#qsCopyNotesBtn").addEventListener("click", () => {
+        const s = getStyle(state.qsStyleId);
+        const fObj = s.formats[state.qsFmt] || s.formats.short;
+        if (fObj && fObj.producer_notes_override) {
+          copyText(fObj.producer_notes_override, "Copied Review Producer Notes follow-up!");
+        }
+      });
+    }
     $("#qsCopyMdBtn").addEventListener("click", () => {
       const s = getStyle(state.qsStyleId);
       const fObj = s.formats.deck;

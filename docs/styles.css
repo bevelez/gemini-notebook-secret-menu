@@ -1469,9 +1469,9 @@ html[data-theme="light"] .hero-h1-accent { color: #9c6c18; }
 .compiler-col-head { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--ink-muted); margin-bottom: 12px; }
 .starter-prompts-list, .compiler-files-list { display: flex; flex-direction: column; gap: 10px; }
 .starter-card, .cfile-card { border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--bg-surface); padding: 14px 16px; }
-.starter-head, .cfile-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.starter-head, .cfile-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }
 .starter-title { font-size: 13px; font-weight: 600; }
-.cfile-name { font-family: var(--font-mono); font-size: 12px; font-weight: 600; }
+.cfile-name { font-family: var(--font-mono); font-size: 12px; font-weight: 600; word-break: break-word; min-width: 0; }
 .starter-text, .cfile-summary { margin: 0; font-size: 13px; line-height: 1.5; color: var(--ink-secondary); }
 .cfile-actions { display: flex; gap: 6px; flex-shrink: 0; }
 
@@ -1973,6 +1973,8 @@ html[data-theme="light"] .hero-h1-accent { color: #9c6c18; }
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .meta-video-shell {
@@ -2044,6 +2046,206 @@ html[data-theme="light"] .hero-h1-accent { color: #9c6c18; }
   .meta-explainer-grid { grid-template-columns: 1fr; }
   .meta-short-video { max-width: 320px; margin: 0 auto; }
   .meta-cine-row { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   ACT 2: FEATURED 60 FPS CINEMA TRAILER + COMPACT STATS STRIP
+   ========================================================================== */
+.cinema-trailer-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--bg-code);
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.42);
+}
+
+.cinema-trailer-shell {
+  background: #06070a;
+  width: 100%;
+}
+
+.cinema-trailer-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #06070a;
+}
+
+.compact-stats-strip {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.compact-stat-item {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  padding: 18px 20px;
+  text-align: center;
+}
+
+.compact-stat-num {
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--ink-primary);
+  margin-bottom: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.compact-stat-lbl {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
+   ACT 6: STREAMLINED 3-STEP HOW-TO + FOCUSED PROMPT GRABBER
+   ========================================================================== */
+.howto-strip-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 24px;
+}
+
+.prompt-grabber-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--bg-code);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+
+.prompt-grabber-top {
+  padding: 14px 18px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pg-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pg-file-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pg-tabs-bar {
+  background: var(--bg-elevated);
+}
+
+.pg-where-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.pg-where-line strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.pg-file-pill {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+}
+
+.pg-prompt-pre {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pg-video-tip {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(240, 200, 110, 0.35);
+  background: rgba(240, 200, 110, 0.06);
+}
+
+.pg-video-tip-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink-primary);
+}
+
+.pg-notes-pre {
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.raw-md-drawer {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.raw-md-drawer summary {
+  cursor: pointer;
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  user-select: none;
+}
+
+.raw-md-drawer summary:hover {
+  color: var(--ink-primary);
+}
+
+.raw-md-drawer-pre {
+  margin-top: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+}
+
+@media (max-width: 860px) {
+  .compact-stats-strip,
+  .howto-strip-3 {
+    grid-template-columns: 1fr;
+  }
+  .pg-picker,
+  .pg-picker .qs-style-select {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
