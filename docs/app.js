@@ -1390,9 +1390,212 @@
     }, { passive: true });
   }
 
+  /* ========================================================================
+     ACT 1.5: NANO BANANA 3 BLIND SxS SPOTLIGHT (WIPE COMPARE + BANANA BURST)
+     ======================================================================== */
+  function initNb3Spotlight() {
+    const stage = $("#nb3WipeStage");
+    const range = $("#nb3WipeRange");
+    const tabsBar = $("#nb3PairTabs");
+    const imgBefore = $("#nb3ImgBefore");
+    const imgAfter = $("#nb3ImgAfter");
+    const lblLeft = $("#nb3LabelLeft");
+    const lblRight = $("#nb3LabelRight");
+    const verdictMeta = $("#nb3VerdictMeta");
+    const verdictText = $("#nb3VerdictText");
+    const inspectBtn = $("#nb3InspectStyleBtn");
+    const editToggleBtn = $("#nb3EditToggleBtn");
+    const bananaBtn = $("#nb3BananaBtn");
+    if (!stage || !range || !tabsBar) return;
+
+    const NB3_PAIRS = {
+      p18: {
+        before: "./assets/nb3_sxs/slider_p18_before.jpg",
+        after: "./assets/nb3_sxs/slider_p18_after.jpg",
+        altBefore: "Pre-NB3 Dec 13 Detailed Infographic in Scale-Model Assembly Manual style",
+        altAfter: "Nano Banana 3 1-shot Detailed Infographic in Scale-Model Assembly Manual style",
+        leftLbl: "BEFORE · PRE-NB3 · 5.5/10",
+        rightLbl: "AFTER · NANO BANANA 3 · 8.5/10",
+        meta: "P18 · #02 SCALE-MODEL ASSEMBLY MANUAL · DETAILED INFOGRAPHIC · DECISIVE (+3.0) · GARBLED 9 \u2192 1",
+        verdict: "Crisp exploded sprue kit with six clean numbered callouts vs. dense Pre-NB3 tables with 9 garbled terms. Generated 1-shot natively in Gemini Notebook.",
+        styleId: 2,
+        fmt: "detailed_infographic",
+        btnLabel: "Get #02 .md Style File",
+        defaultWipe: 52,
+      },
+      p10: {
+        before: "./assets/nb3_sxs/slider_p10_before.jpg",
+        after: "./assets/nb3_sxs/slider_p10_after.jpg",
+        altBefore: "Pre-NB3 Dec 13 Detailed Infographic in Cathedral Stained Glass style",
+        altAfter: "Nano Banana 3 1-shot Detailed Infographic in Cathedral Stained Glass style",
+        leftLbl: "BEFORE · PRE-NB3 · 5.6/10",
+        rightLbl: "AFTER · NANO BANANA 3 · 8.5/10",
+        meta: "P10 · #07 CATHEDRAL STAINED GLASS · DETAILED INFOGRAPHIC · DECISIVE (+2.9) · GARBLED 6 \u2192 0",
+        verdict: "Authentic five-lancet Gothic cathedral window with flawless captions vs. crowded Pre-NB3 panels with 6 garbles. Zero retries inside Gemini Notebook.",
+        styleId: 7,
+        fmt: "detailed_infographic",
+        btnLabel: "Get #07 .md Style File",
+        defaultWipe: 50,
+      },
+      p28: {
+        before: "./assets/nb3_sxs/slider_p28_before.jpg",
+        after: "./assets/nb3_sxs/slider_p28_after.jpg",
+        altBefore: "Pre-NB3 Dec 13 Detailed Deck cover in 1958 Swiss Brutalist Poster style",
+        altAfter: "Nano Banana 3 1-shot Detailed Deck cover in 1958 Swiss Brutalist Poster style",
+        leftLbl: "BEFORE · PRE-NB3 · 5.8/10",
+        rightLbl: "AFTER · NANO BANANA 3 · 8.8/10",
+        meta: "P28 · #22 1958 SWISS BRUTALIST POSTER · DETAILED DECK · DECISIVE (+3.0) · GARBLED 1 \u2192 0",
+        verdict: "Clean architectural Swiss grid cover and exact molecular stoichiometry vs. struck-through Pre-NB3 headline and empty header cell.",
+        styleId: 22,
+        fmt: "detailed_deck",
+        btnLabel: "Get #22 .md Style File",
+        defaultWipe: 50,
+      },
+      edit1: {
+        before: "./assets/nb3_sxs/slider_edit1_before.jpg",
+        after: "./assets/nb3_sxs/slider_edit1_after.jpg",
+        altBefore: "Original 3D Isometric Cutaway slide before Nano Banana 3 headline edit",
+        altAfter: "Nano Banana 3 edited 3D Isometric Cutaway slide reading Inside the Solar Engine with artwork intact",
+        leftLbl: "BEFORE EDIT · ORIGINAL SLIDE",
+        rightLbl: "AFTER NB3 EDIT · \"INSIDE THE SOLAR ENGINE\" · 25.4s",
+        meta: "SLIDE EDITING · #30 3D ISOMETRIC CUTAWAY · EDIT ONE LINE, KEEP THE WHOLE SLIDE · 99.6% INTACT",
+        verdict: "Edit one line. Keep the whole slide. Asked Gemini Notebook to swap only the bottom caption to \"Inside the Solar Engine\" and the entire 3D isometric artwork stayed 99.6% identical with 0 accidental redraws.",
+        styleId: 30,
+        fmt: "deck",
+        btnLabel: "Get #30 .md Style File",
+        defaultWipe: 32,
+        isEdit: true,
+      },
+    };
+
+    let activeKey = "p18";
+
+    function setWipe(pct) {
+      const clamped = Math.max(4, Math.min(96, Number(pct) || 50));
+      stage.style.setProperty("--wipe", clamped + "%");
+      range.value = String(clamped);
+    }
+
+    function setLegendText(el, text) {
+      if (!el) return;
+      const spans = el.querySelectorAll("span");
+      if (spans.length >= 2) {
+        spans[1].textContent = text;
+      } else {
+        el.textContent = text;
+      }
+    }
+
+    function renderNb3Pair(key) {
+      const item = NB3_PAIRS[key] || NB3_PAIRS.p18;
+      activeKey = key;
+
+      imgBefore.src = item.before;
+      imgBefore.alt = item.altBefore;
+      imgAfter.src = item.after;
+      imgAfter.alt = item.altAfter;
+      stage.classList.toggle("is-edit-mode", Boolean(item.isEdit));
+      setLegendText(lblLeft, item.leftLbl);
+      setLegendText(lblRight, item.rightLbl);
+      verdictMeta.textContent = item.meta;
+      verdictText.textContent = item.verdict;
+
+      if (inspectBtn) {
+        inspectBtn.textContent = item.btnLabel;
+        inspectBtn.dataset.nb3StyleId = String(item.styleId);
+        inspectBtn.dataset.nb3Fmt = item.fmt;
+      }
+
+      if (editToggleBtn) {
+        editToggleBtn.style.display = "none";
+      }
+
+      $$("#nb3PairTabs .nb3-pair-tab").forEach((b) => {
+        const isOn = b.dataset.nb3Pair === key;
+        b.classList.toggle("active", isOn);
+        b.setAttribute("aria-selected", String(isOn));
+      });
+
+      setWipe(item.defaultWipe);
+    }
+
+    range.addEventListener("input", () => setWipe(range.value));
+    tabsBar.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-nb3-pair]");
+      if (btn) renderNb3Pair(btn.dataset.nb3Pair);
+    });
+
+    if (inspectBtn) {
+      inspectBtn.addEventListener("click", () => {
+        const sid = Number(inspectBtn.dataset.nb3StyleId || 2);
+        const fmt = inspectBtn.dataset.nb3Fmt || "detailed_infographic";
+        openBooth(sid, fmt, "base");
+      });
+    }
+
+    /* Clickable 3D Nano Banana Badge with Festive Particle Burst */
+    if (bananaBtn) {
+      let taps = 0;
+      const statusEl = $("#nb3BananaStatus");
+      const counterEl = $("#nb3BananaCounter");
+      const milestones = [
+        "35 / 48 independent blind wins (72.9%)!",
+        "12 / 12 Standard Infographics swept!",
+        "-97.9% garbled text on Infographics (96 \u2192 2)!",
+        "6-0 decisive blind wins for Nano Banana 3!",
+        "99.6% Slide Editing pixel stability!",
+        "All 39 .md styles run natively in Gemini Notebook!",
+      ];
+      const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      bananaBtn.addEventListener("click", () => {
+        taps += 1;
+        bananaBtn.classList.add("is-popping");
+        setTimeout(() => bananaBtn.classList.remove("is-popping"), 150);
+
+        if (statusEl) statusEl.textContent = "Receipt " + (((taps - 1) % milestones.length) + 1) + " of " + milestones.length;
+        if (counterEl) counterEl.textContent = "72.9% BLIND WIN RATE · 1-SHOT";
+        showToast(milestones[(taps - 1) % milestones.length]);
+
+        if (prefersReduced) return;
+        const rect = bananaBtn.getBoundingClientRect();
+        const originX = rect.left + Math.min(48, rect.width * 0.22);
+        const originY = rect.top + rect.height * 0.5;
+        const count = 8;
+        const luminousSvg = `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="4.2" stroke="currentColor" stroke-width="1.75"/><path d="M3.2 12.5C6.1 11.1 9.0 11.1 11.9 11.9" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M17.3 13.7H20.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M13.5 6.8H15.5V8.6C16.8 10.1 17.5 12.1 17.1 14.1C16.5 16.7 13.9 18.0 10.9 17.7C8.9 17.5 7.4 16.3 6.9 15.1C6.7 14.6 7.0 14.1 7.6 14.1C10.5 14.1 12.8 12.4 13.3 9.5C13.4 8.7 13.5 7.7 13.5 6.8Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+        for (let i = 0; i < count; i += 1) {
+          const p = document.createElement("span");
+          p.className = "nb3-burst-particle";
+          p.innerHTML = luminousSvg;
+          p.style.color = i % 3 === 0 ? "#76bbff" : "#ecdf77";
+          p.style.left = originX + "px";
+          p.style.top = originY + "px";
+          p.style.opacity = "1";
+          p.style.transform = "translate(-50%, -50%) scale(0.45) rotate(0deg)";
+          document.body.appendChild(p);
+
+          const angle = (-Math.PI * 0.92) + (Math.random() * Math.PI * 1.35);
+          const dist = 60 + Math.random() * 105;
+          const dx = Math.cos(angle) * dist;
+          const dy = Math.sin(angle) * dist - 22;
+          const rot = (Math.random() - 0.5) * 90;
+          const sc = 0.72 + Math.random() * 0.45;
+
+          requestAnimationFrame(() => {
+            p.style.transform = `translate(calc(-50% + ${dx.toFixed(1)}px), calc(-50% + ${dy.toFixed(1)}px)) scale(${sc.toFixed(2)}) rotate(${rot.toFixed(0)}deg)`;
+            p.style.opacity = "0";
+          });
+          setTimeout(() => p.remove(), 900);
+        }
+      });
+    }
+  }
+
   /* Boot */
   initHeader();
   initFolio();
+  initNb3Spotlight();
   initScrollChoreography();
   initWorlds();
   initProofRoom();

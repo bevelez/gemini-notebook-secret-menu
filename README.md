@@ -8,7 +8,7 @@
 
 `39 visual styles` · `10 craft families` · `6 native Studio outputs` · `1,872 tested creations` · `Free & Open`
 
-[**1,872 Live Examples Vault**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) &nbsp;·&nbsp; [**Watch 3:49 How-To Video**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720/artifact/9eabc857-5e0f-486c-8f51-36247c861bbc) &nbsp;·&nbsp; [**Interactive Gallery (`bevelez.ai`)**](https://bevelez.ai/gemini-notebook-secret-menu/) &nbsp;·&nbsp; [**Style Builder (`#40`)**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720)
+[**Nano Banana 3 SxS Upgrade**](https://bevelez.ai/nano-banana-3/) &nbsp;·&nbsp; [**1,872 Live Examples Vault**](https://docs.google.com/presentation/d/1zuvK2WSzAooGIJHNz5UbjtlYbkDZQ0n5NABk7BPwYAY/edit) &nbsp;·&nbsp; [**Watch 3:49 How-To Video**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720/artifact/9eabc857-5e0f-486c-8f51-36247c861bbc) &nbsp;·&nbsp; [**Interactive Gallery (`bevelez.ai`)**](https://bevelez.ai/gemini-notebook-secret-menu/) &nbsp;·&nbsp; [**Style Builder (`#40`)**](https://notebook.google.com/notebook/74eec442-ec94-4b84-b2cd-2f6b2eeaa720)
 
 </div>
 
@@ -48,6 +48,47 @@
 Each style in [`styles/`](styles/) is **one standalone `.md` file** that transforms all **6 native Gemini Notebook Studio outputs** from the exact same upload:
 
 `Standard Infographic` · `Detailed Infographic (BETA)` · `Presenter Slides` · `Detailed Deck` · `9:16 Video Short` · `16:9 Cinematic Video`
+
+---
+
+## New: Nano Banana 3 Blind SxS Receipts (Dec 17, 2026)
+
+**Gemini Notebook** just upgraded Studio Infographics, Slide Decks, and Slide Editing to **Nano Banana 3**. To measure the real-world leap on these exact `.md` style files, we ran a **48-pair blind side-by-side benchmark** across 12 diverse styles and 4 Studio formats, **independently blind-reviewed** (randomized A/B, stripped of dates and Studio chrome), plus two **Native Slide Editing** Before vs. After tests.
+
+| Blind SxS Metric (48 Pairs · 12 Styles x 4 Formats) | Result | Detail |
+| :--- | :---: | :--- |
+| **Overall Blind Win Rate (Independent Review)** | **35 / 48 (72.9%)** | Mean quality rose `7.11 -> 7.89` (`+0.78`); 4 styles swept `4-0` |
+| **Standard Infographics** | **12 / 12 (100%)** | Zero garbled tokens (`33 -> 0`); mean score `6.83 -> 8.19` |
+| **Infographic Garbled Text Reduction** | **-97.9%** | `96 -> 2` garbled tokens across all 24 Infographic pairs (`111 -> 23`, `-79.3%` overall) |
+| **Decisive-Margin Blind Wins** | **6-0** | Every decisive blind verdict (`+2.8` to `+3.0` jump) went to Nano Banana 3 |
+| **Native Slide Editing Pixel Stability** | **99.6%** | `99.60%` & `99.55%` pixel similarity outside edit band (`0.00%` / `0.003%` shifted `>15` RGB · `SSIM > 0.9996`, `0` redraws) |
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://bevelez.ai/nano-banana-3/"><img src="docs/assets/nb3_sxs/p18_scale_model_sxs.jpg" alt="P18 Scale-Model Assembly Manual Before vs After Nano Banana 3 SxS" width="100%" /></a><br/>
+      <sub><strong>P18 · #02 Scale-Model Assembly Manual</strong> (Detailed Infographic)<br/>Blind score <code>5.5 -> 8.5</code> · Garbled text <code>9 -> 1</code> · <a href="styles/02_scale_model_assembly_manual.md"><code>.md</code></a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://bevelez.ai/nano-banana-3/"><img src="docs/assets/nb3_sxs/p10_stained_glass_sxs.jpg" alt="P10 Cathedral Stained Glass Before vs After Nano Banana 3 SxS" width="100%" /></a><br/>
+      <sub><strong>P10 · #07 Cathedral Stained Glass</strong> (Detailed Infographic)<br/>Blind score <code>5.6 -> 8.5</code> · Garbled text <code>6 -> 0</code> · <a href="styles/07_stained_glass_mosaic.md"><code>.md</code></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://bevelez.ai/nano-banana-3/"><img src="docs/assets/nb3_sxs/p28_swiss_deck_sxs.jpg" alt="P28 1958 Swiss Brutalist Poster Detailed Deck Before vs After Nano Banana 3 SxS" width="100%" /></a><br/>
+      <sub><strong>P28 · #22 1958 Swiss Brutalist Poster</strong> (Detailed Deck)<br/>Blind score <code>5.8 -> 8.8</code> · Garbled text <code>1 -> 0</code> · <a href="styles/22_swiss_brutalist_poster.md"><code>.md</code></a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://bevelez.ai/nano-banana-3/"><img src="docs/assets/nb3_sxs/slide_edit_stability.jpg" alt="Native Slide Editing Before vs After showing Edit one line, keep the whole slide with 99.6% pixel similarity" width="100%" /></a><br/>
+      <sub><strong>Native Slide Editing · Edit One Line, Keep the Whole Slide</strong> (#30 Isometric &amp; #10 Cel Anime)<br/><code>99.60%</code> &amp; <code>99.55%</code> pixel similarity · <code>0</code> accidental redraws</sub>
+    </td>
+  </tr>
+</table>
+
+> **Transparent Methodology Note:** The Dec 13 Pre-NB3 baselines came from a **QA-filtered pool** (screened during the original 1,872-artifact vault run), while every Dec 17 **Nano Banana 3** artifact ran strictly **1-shot with 0 retries** using the exact same source notes and `.md` style files. Even against a curated baseline, Gemini Notebook with Nano Banana 3 swept Standard Infographics `12/12`, cut Infographic text errors by `97.9%`, and took all `6` decisive blind wins.
+
+**Explore all 48 interactive draggable pairs:** [**bevelez.ai/nano-banana-3/**](https://bevelez.ai/nano-banana-3/) &nbsp;·&nbsp; **Tap through the new 10-slide deck:** [**Nano Banana 3 Mobile Receipts (Google Slides)**](https://docs.google.com/presentation/d/1x225ARIhnTPnikV-us9sZEGDg8DV4jxr0fr4pyu5co0/edit) &nbsp;·&nbsp; **Try any `.md` style live inside:** [**Gemini Notebook (`notebook.google.com`)**](https://notebook.google.com)
 
 ---
 
